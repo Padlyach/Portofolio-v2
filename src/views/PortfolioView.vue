@@ -329,6 +329,26 @@ export default {
           category: 'frontend',
           github: 'https://github.com/Padlyach/WebsiteMusic',
           demo: 'https://website-music-tau.vercel.app/'
+        },
+         {
+          id: 12,
+          name: 'Website Compny Profile SIMBIKA',
+          imageUrl: 'simbika',
+          status: 'Ini Adalah Website Compny Profil Dari Perusahan Simbika .',
+          tech: 'NextJS, Tailwind CSS, JS',
+          category: 'frontend',
+          github: '',
+          demo: ''
+        }, 
+         {
+          id: 13,
+          name: 'Compny Profile SAS',
+          imageUrl: 'sas',
+          status: 'Ini Adalah Website Company Profile Dari Perusahan SAS .',
+          tech: 'NextJS , Tailwind CSS, JS',
+          category: 'frontend',
+          github: '',
+          demo: ''
         }, 
       ]
     };
