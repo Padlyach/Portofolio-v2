@@ -16,7 +16,7 @@
         </h1>
       </div>
       <p class="text-white pr-4 fade-in-from-left">
-        Selamat datang di situs web portofolio saya<span class="wave">👋🏼</span>
+        Selamat datang di website portofolio saya.
       </p>
       <br>
       <!-- Optional Resume Button -->

@@ -207,16 +207,6 @@
           </h4>
         </div>
 
-        <div class="certificates-gallery flex flex-wrap justify-center gap-6 py-8">
-          <img
-            v-for="img in certificateImages"
-            :key="img"
-            :src="img"
-            class="certificate-img shadow-xl rounded-2xl"
-            alt="Certificate"
-          />
-        </div>
-
         <SertifikatView />
       </section>
 
